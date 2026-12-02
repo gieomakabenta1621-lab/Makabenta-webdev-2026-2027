@@ -1,0 +1,1 @@
+const css={Grass:'grass',Water:'water',Fire:'fire',Rock:'rock',Flying:'flying'}; export default function TypeBadge({type}){return <span className={`type-badge type-${css[type]||'other'}`}>{type}</span>}

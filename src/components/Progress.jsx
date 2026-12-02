@@ -1,0 +1,1 @@
+export default function Progress({label,value=0,variant='level'}){const n=Math.max(0,Math.min(200,Number(value)||0));return <div className="progress-row"><div className="progress-meta"><span>{label||variant}</span><b>{n}/200</b></div><div className={`progress-track progress-${variant}`}><span style={{width:`${n/2}%`}}/></div></div>}

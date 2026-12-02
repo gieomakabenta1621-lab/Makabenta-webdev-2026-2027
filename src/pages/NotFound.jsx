@@ -1,0 +1,1 @@
+import {Link} from 'react-router-dom';export default function NotFound(){return <main className="not-found"><div className="question">?</div><small>404 — PAGE NOT FOUND</small><h1>A wild error appeared!</h1><p>This page is not in your PokéDex.</p><Link className="button button-default" to="/">Return to Gallery</Link></main>}

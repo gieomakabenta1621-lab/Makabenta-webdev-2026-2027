@@ -1,0 +1,1 @@
+import {Link,NavLink} from 'react-router-dom'; import Button from './Button'; export default function Header({onCreate}){return <header className="header"><Link to="/" className="brand">◉ Poké<span>Dex</span></Link><nav><NavLink to="/">Gallery</NavLink><Button variant="positive" onClick={onCreate}>＋ Create</Button></nav></header>}

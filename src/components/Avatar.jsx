@@ -1,0 +1,1 @@
+export default function Avatar({src,name='Pokémon',variant='default',background}){return <div className={`avatar avatar-${variant}`} style={background?{background}:undefined}>{src?<img src={src} alt={name} onError={e=>e.currentTarget.style.display='none'}/>:<span>?</span>}</div>}
